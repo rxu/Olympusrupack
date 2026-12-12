@@ -136,6 +136,7 @@ $lang = array_merge($lang, [
 	'USERNAME_BEGINS_WITH'	=> 'Имя пользователя начинается с',
 	'USER_ADMIN'			=> 'Администрировать',
 	'USER_BAN'				=> 'Блокировка',
+	'USER_BANNED'			=> 'Заблокирован',
 	'USER_FORUM'			=> 'Статистика пользователя',
 	'USER_LAST_REMINDED'	=> [
 		0		=> 'Нет напоминаний, отправленных в это время',

@@ -232,6 +232,9 @@ $lang = array_merge($lang, [
 	'SERVER_CONFIG'				=> 'Настройки сервера',
 	'SCRIPT_PATH'				=> 'Путь к конференции',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Путь к папке, содержащей phpBB, относительно имени домена. Например, <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Необходимо указать имя домена.',
 ]);
 
 // Default database schema entries…
